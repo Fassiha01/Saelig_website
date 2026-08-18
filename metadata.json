@@ -1,0 +1,6 @@
+{
+  "name": "Sælig",
+  "description": "A luxury transformational brand sanctuary and lifestyle platform featuring sacred rituals, bespoke capsules, mindful meditation, and holistic offerings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

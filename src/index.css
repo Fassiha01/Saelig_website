@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --gold: #C9A24B;
+    --gold-light: #E8D08D;
+    --gold-dark: #8F6D23;
+    --cream: #F8F3E9;
+    --cream-soft: #FCF8F0;
+    --midnight: #0A122E;
+    --midnight-light: #121F47;
+    --ink: #2C2419;
+  }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    color: #2C2419;
+    background-color: #F8F3E9;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  .font-display {
+    font-family: 'Marcellus', 'Cormorant Garamond', serif;
+  }
+}
+
+/* 3D and Luxury interactive classes */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B98F32 0%, #E8D08D 50%, #C9A24B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(90deg, #A88126 0%, #D4AF37 45%, #F0DE9C 60%, #C9A24B 100%);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px rgba(201, 162, 75, 0.25);
+}
+
+.gold-glass {
+  background: rgba(201, 162, 75, 0.06);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(201, 162, 75, 0.3);
+}
+
+.midnight-glass {
+  background: rgba(10, 18, 46, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 162, 75, 0.25);
+}
+
+.cream-glass {
+  background: rgba(248, 243, 233, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 162, 75, 0.35);
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.5deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 7s ease-in-out infinite;
+}
+
+@keyframes shimmerEffect {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.btn-gold-shimmer {
+  background: linear-gradient(90deg, #A88126 0%, #D4AF37 25%, #FFF2B2 50%, #D4AF37 75%, #A88126 100%);
+  background-size: 200% auto;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-shimmer:hover {
+  background-position: right center;
+  box-shadow: 0 10px 30px rgba(168, 129, 38, 0.35);
+  transform: translateY(-2px);
+}
